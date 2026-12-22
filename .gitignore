@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Next.js build outputs
+.next/
+out/
+next-env.d.ts
+
+# TypeScript incremental cache
+*.tsbuildinfo
+
+# Local environment files (keep the documented template)
+.env*
+!.env.example
+
+# Vercel project metadata
+.vercel/
+
+# Test artifacts
+/coverage/
+
+# OS / Editor noise
+.DS_Store
+Thumbs.db

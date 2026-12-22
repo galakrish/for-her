@@ -1,0 +1,1546 @@
+{
+  "schemaVersion": "1.0.0",
+  "project": "MY LOVE LANGUAGE — BY KRISH",
+  "importerScript": "scripts/import-language-workbooks.ts",
+  "sources": {
+    "technicalWorkbook": {
+      "file": "data/imports/tech-language-codes_EN.xlsx",
+      "originalLocationNote": "Original file was supplied at workspace root (tech-language-codes_EN.xlsx) and copied byte-for-byte without modification to data/imports/tech-language-codes_EN.xlsx.",
+      "sheet": "Data",
+      "availableSheets": [
+        "Data"
+      ],
+      "dimension": "A1:D184",
+      "byteSize": 14130,
+      "sha256": "AF6DC2C76EEF80B0DCE6BE3A8E33286FD9BEE2339344EC13F194A9B8451EDE91",
+      "expectedHeaders": [
+        "ISO 639-1",
+        "ISO 639-2",
+        "Language Name",
+        "Native Name"
+      ],
+      "actualHeaders": [
+        "ISO 639-1",
+        "ISO 639-2",
+        "Language Name",
+        "Native Name"
+      ],
+      "headersValid": true,
+      "totalSheetRows": 184,
+      "populatedDataRows": 183,
+      "blankRowsSkipped": 0
+    },
+    "geographicalWorkbook": {
+      "file": "data/imports/geo-languages_EN.xlsx",
+      "originalLocationNote": "Original file was supplied at workspace root (geo-languages_EN.xlsx) and copied byte-for-byte without modification to data/imports/geo-languages_EN.xlsx.",
+      "sheet": "Data",
+      "availableSheets": [
+        "Data"
+      ],
+      "dimension": "A1:E334",
+      "byteSize": 17775,
+      "sha256": "C41B4627E0A90E3FF4ABFA4C9C30134F572368E07BE5A4DDED5A071743B4627B",
+      "expectedHeaders": [
+        "ISO Alpha-2",
+        "ISO Alpha-3",
+        "Country",
+        "Language Code",
+        "Language"
+      ],
+      "actualHeaders": [
+        "ISO Alpha-2",
+        "ISO Alpha-3",
+        "Country",
+        "Language Code",
+        "Language"
+      ],
+      "headersValid": true,
+      "totalSheetRows": 334,
+      "populatedDataRows": 333,
+      "blankRowsSkipped": 0
+    },
+    "visualReference": {
+      "file": "references/recording-24.mp4",
+      "exists": true,
+      "byteSize": 5849059,
+      "sha256": "7762D610621A3DEBE447FC832AD0FD3CD47CAFC49B772DFAF6812D0C300769D5",
+      "originalLocationNote": "Original file was supplied at workspace root (recording-24.mp4) and copied byte-for-byte without modification to references/recording-24.mp4."
+    }
+  },
+  "counts": {
+    "technicalLanguageRecords": 183,
+    "geographicalAssociations": 333,
+    "distinctCountries": 195,
+    "distinctGeoLanguageCodes": 140,
+    "distinctGeoLanguageLabels": 141,
+    "matchedGeoLanguageCodes": 107,
+    "unmatchedGeoLanguageCodes": 33,
+    "matchedGeoAssociations": 300,
+    "unmatchedGeoAssociations": 33,
+    "techOnlyLanguageCodes": 76,
+    "totalCatalogRecords": 216
+  },
+  "expectedCounts": {
+    "technicalLanguageRecords": 183,
+    "geographicalAssociations": 333,
+    "distinctCountries": 195,
+    "distinctGeoLanguageCodes": 140,
+    "distinctGeoLanguageLabels": 141,
+    "unmatchedGeoLanguageCodes": 33
+  },
+  "validation": {
+    "allHeadersValid": true,
+    "countsMatchExpected": true,
+    "zeroMissingValues": true,
+    "fatalErrorCount": 0,
+    "warningCount": 4,
+    "checks": [
+      {
+        "name": "tech_headers_valid",
+        "expected": true,
+        "actual": true,
+        "passed": true
+      },
+      {
+        "name": "geo_headers_valid",
+        "expected": true,
+        "actual": true,
+        "passed": true
+      },
+      {
+        "name": "technical_language_records",
+        "expected": 183,
+        "actual": 183,
+        "passed": true
+      },
+      {
+        "name": "geographical_associations",
+        "expected": 333,
+        "actual": 333,
+        "passed": true
+      },
+      {
+        "name": "distinct_countries",
+        "expected": 195,
+        "actual": 195,
+        "passed": true
+      },
+      {
+        "name": "distinct_geo_language_codes",
+        "expected": 140,
+        "actual": 140,
+        "passed": true
+      },
+      {
+        "name": "distinct_geo_language_labels",
+        "expected": 141,
+        "actual": 141,
+        "passed": true
+      },
+      {
+        "name": "unmatched_geo_language_codes",
+        "expected": 33,
+        "actual": 33,
+        "passed": true
+      }
+    ]
+  },
+  "missingValues": [],
+  "malformedRecords": [
+    {
+      "file": "data/imports/tech-language-codes_EN.xlsx",
+      "sheet": "Data",
+      "row": 10,
+      "column": "Native Name",
+      "code": "POSSIBLE_CORRUPTED_PLACEHOLDER",
+      "severity": "warning",
+      "rawValue": "Հայdelays",
+      "message": "Value \"Հայdelays\" contains literal ASCII fragment \"delays\" fused to non-ASCII script; preserved verbatim from source workbook and flagged for manual verification."
+    },
+    {
+      "file": "data/imports/geo-languages_EN.xlsx",
+      "sheet": "Data",
+      "row": 139,
+      "column": "ISO Alpha-2 / ISO Alpha-3",
+      "code": "USER_ASSIGNED_COUNTRY_CODE",
+      "severity": "info",
+      "rawValue": "XK/UNK",
+      "message": "Country \"Kosovo\" uses user-assigned/non-standard code pair (XK/UNK); preserved verbatim."
+    },
+    {
+      "file": "data/imports/geo-languages_EN.xlsx",
+      "sheet": "Data",
+      "row": 140,
+      "column": "ISO Alpha-2 / ISO Alpha-3",
+      "code": "USER_ASSIGNED_COUNTRY_CODE",
+      "severity": "info",
+      "rawValue": "XK/UNK",
+      "message": "Country \"Kosovo\" uses user-assigned/non-standard code pair (XK/UNK); preserved verbatim."
+    }
+  ],
+  "duplicates": {
+    "techExactRows": [],
+    "techDuplicateIso639_1": [],
+    "techDuplicateIso639_2": [],
+    "techDuplicateLanguageName": [],
+    "techDuplicateNativeName": [
+      {
+        "key": "isiNdebele",
+        "count": 2,
+        "rows": [
+          113,
+          147
+        ],
+        "details": [
+          "nd/nde North Ndebele (isiNdebele)",
+          "nr/nbl South Ndebele (isiNdebele)"
+        ]
+      }
+    ],
+    "geoExactRows": [],
+    "geoDuplicateCountryCodePairs": [],
+    "geoCountryIdentifierMismatches": [],
+    "geoCodesWithMultipleLabels": [
+      {
+        "key": "sot",
+        "count": 2,
+        "rows": [
+          149,
+          261,
+          328
+        ],
+        "details": [
+          "row 149: Lesotho -> \"Sotho\"",
+          "row 261: South Africa -> \"Southern Sotho\"",
+          "row 328: Zimbabwe -> \"Sotho\""
+        ]
+      }
+    ],
+    "geoLabelsSharedByMultipleCodes": []
+  },
+  "reconciliation": {
+    "unmatchedGeoCodes": [
+      {
+        "languageCode": "arc",
+        "observedLabels": [
+          "Aramaic"
+        ],
+        "associationCount": 1,
+        "countries": [
+          {
+            "isoAlpha2": "IQ",
+            "isoAlpha3": "IRQ",
+            "country": "Iraq",
+            "languageLabel": "Aramaic",
+            "sourceRow": 120
+          }
+        ],
+        "status": "provisional",
+        "possibleNameOverlapWithTechRecords": []
+      },
+      {
+        "languageCode": "ber",
+        "observedLabels": [
+          "Berber"
+        ],
+        "associationCount": 1,
+        "countries": [
+          {
+            "isoAlpha2": "MA",
+            "isoAlpha3": "MAR",
+            "country": "Morocco",
+            "languageLabel": "Berber",
+            "sourceRow": 180
+          }
+        ],
+        "status": "provisional",
+        "possibleNameOverlapWithTechRecords": []
+      },
+      {
+        "languageCode": "bjz",
+        "observedLabels": [
+          "Belizean Creole"
+        ],
+        "associationCount": 1,
+        "countries": [
+          {
+            "isoAlpha2": "BZ",
+            "isoAlpha3": "BLZ",
+            "country": "Belize",
+            "languageLabel": "Belizean Creole",
+            "sourceRow": 25
+          }
+        ],
+        "status": "provisional",
+        "possibleNameOverlapWithTechRecords": []
+      },
+      {
+        "languageCode": "bwg",
+        "observedLabels": [
+          "Chibarwe"
+        ],
+        "associationCount": 1,
+        "countries": [
+          {
+            "isoAlpha2": "ZW",
+            "isoAlpha3": "ZWE",
+            "country": "Zimbabwe",
+            "languageLabel": "Chibarwe",
+            "sourceRow": 321
+          }
+        ],
+        "status": "provisional",
+        "possibleNameOverlapWithTechRecords": []
+      },
+      {
+        "languageCode": "ckb",
+        "observedLabels": [
+          "Sorani"
+        ],
+        "associationCount": 1,
+        "countries": [
+          {
+            "isoAlpha2": "IQ",
+            "isoAlpha3": "IRQ",
+            "country": "Iraq",
+            "languageLabel": "Sorani",
+            "sourceRow": 121
+          }
+        ],
+        "status": "provisional",
+        "possibleNameOverlapWithTechRecords": []
+      },
+      {
+        "languageCode": "cnr",
+        "observedLabels": [
+          "Montenegrin"
+        ],
+        "associationCount": 1,
+        "countries": [
+          {
+            "isoAlpha2": "ME",
+            "isoAlpha3": "MNE",
+            "country": "Montenegro",
+            "languageLabel": "Montenegrin",
+            "sourceRow": 178
+          }
+        ],
+        "status": "provisional",
+        "possibleNameOverlapWithTechRecords": []
+      },
+      {
+        "languageCode": "crs",
+        "observedLabels": [
+          "Seychellois Creole"
+        ],
+        "associationCount": 1,
+        "countries": [
+          {
+            "isoAlpha2": "SC",
+            "isoAlpha3": "SYC",
+            "country": "Seychelles",
+            "languageLabel": "Seychellois Creole",
+            "sourceRow": 246
+          }
+        ],
+        "status": "provisional",
+        "possibleNameOverlapWithTechRecords": []
+      },
+      {
+        "languageCode": "fil",
+        "observedLabels": [
+          "Filipino"
+        ],
+        "associationCount": 1,
+        "countries": [
+          {
+            "isoAlpha2": "PH",
+            "isoAlpha3": "PHL",
+            "country": "Philippines",
+            "languageLabel": "Filipino",
+            "sourceRow": 222
+          }
+        ],
+        "status": "provisional",
+        "possibleNameOverlapWithTechRecords": []
+      },
+      {
+        "languageCode": "gil",
+        "observedLabels": [
+          "Gilbertese"
+        ],
+        "associationCount": 1,
+        "countries": [
+          {
+            "isoAlpha2": "KI",
+            "isoAlpha3": "KIR",
+            "country": "Kiribati",
+            "languageLabel": "Gilbertese",
+            "sourceRow": 138
+          }
+        ],
+        "status": "provisional",
+        "possibleNameOverlapWithTechRecords": []
+      },
+      {
+        "languageCode": "glc",
+        "observedLabels": [
+          "Galician"
+        ],
+        "associationCount": 1,
+        "countries": [
+          {
+            "isoAlpha2": "ES",
+            "isoAlpha3": "ESP",
+            "country": "Spain",
+            "languageLabel": "Galician",
+            "sourceRow": 272
+          }
+        ],
+        "status": "provisional",
+        "possibleNameOverlapWithTechRecords": [
+          {
+            "id": "iso639-2:glg",
+            "iso639_1": "gl",
+            "iso639_2": "glg",
+            "languageName": "Galician",
+            "note": "Informational only: exact/normalized English label matches \"Galician\" (glg), but geo code \"glc\" does NOT match \"glg\". Kept separate and provisional without merging."
+          }
+        ]
+      },
+      {
+        "languageCode": "gsw",
+        "observedLabels": [
+          "Swiss German"
+        ],
+        "associationCount": 1,
+        "countries": [
+          {
+            "isoAlpha2": "CH",
+            "isoAlpha3": "CHE",
+            "country": "Switzerland",
+            "languageLabel": "Swiss German",
+            "sourceRow": 283
+          }
+        ],
+        "status": "provisional",
+        "possibleNameOverlapWithTechRecords": []
+      },
+      {
+        "languageCode": "hgm",
+        "observedLabels": [
+          "Khoekhoe"
+        ],
+        "associationCount": 1,
+        "countries": [
+          {
+            "isoAlpha2": "NA",
+            "isoAlpha3": "NAM",
+            "country": "Namibia",
+            "languageLabel": "Khoekhoe",
+            "sourceRow": 187
+          }
+        ],
+        "status": "provisional",
+        "possibleNameOverlapWithTechRecords": []
+      },
+      {
+        "languageCode": "hif",
+        "observedLabels": [
+          "Fiji Hindi"
+        ],
+        "associationCount": 1,
+        "countries": [
+          {
+            "isoAlpha2": "FJ",
+            "isoAlpha3": "FJI",
+            "country": "Fiji",
+            "languageLabel": "Fiji Hindi",
+            "sourceRow": 92
+          }
+        ],
+        "status": "provisional",
+        "possibleNameOverlapWithTechRecords": []
+      },
+      {
+        "languageCode": "jam",
+        "observedLabels": [
+          "Jamaican Patois"
+        ],
+        "associationCount": 1,
+        "countries": [
+          {
+            "isoAlpha2": "JM",
+            "isoAlpha3": "JAM",
+            "country": "Jamaica",
+            "languageLabel": "Jamaican Patois",
+            "sourceRow": 130
+          }
+        ],
+        "status": "provisional",
+        "possibleNameOverlapWithTechRecords": []
+      },
+      {
+        "languageCode": "kck",
+        "observedLabels": [
+          "Kalanga"
+        ],
+        "associationCount": 1,
+        "countries": [
+          {
+            "isoAlpha2": "ZW",
+            "isoAlpha3": "ZWE",
+            "country": "Zimbabwe",
+            "languageLabel": "Kalanga",
+            "sourceRow": 323
+          }
+        ],
+        "status": "provisional",
+        "possibleNameOverlapWithTechRecords": []
+      },
+      {
+        "languageCode": "khi",
+        "observedLabels": [
+          "Khoisan"
+        ],
+        "associationCount": 1,
+        "countries": [
+          {
+            "isoAlpha2": "ZW",
+            "isoAlpha3": "ZWE",
+            "country": "Zimbabwe",
+            "languageLabel": "Khoisan",
+            "sourceRow": 324
+          }
+        ],
+        "status": "provisional",
+        "possibleNameOverlapWithTechRecords": []
+      },
+      {
+        "languageCode": "kwn",
+        "observedLabels": [
+          "Kwangali"
+        ],
+        "associationCount": 1,
+        "countries": [
+          {
+            "isoAlpha2": "NA",
+            "isoAlpha3": "NAM",
+            "country": "Namibia",
+            "languageLabel": "Kwangali",
+            "sourceRow": 188
+          }
+        ],
+        "status": "provisional",
+        "possibleNameOverlapWithTechRecords": []
+      },
+      {
+        "languageCode": "loz",
+        "observedLabels": [
+          "Lozi"
+        ],
+        "associationCount": 1,
+        "countries": [
+          {
+            "isoAlpha2": "NA",
+            "isoAlpha3": "NAM",
+            "country": "Namibia",
+            "languageLabel": "Lozi",
+            "sourceRow": 189
+          }
+        ],
+        "status": "provisional",
+        "possibleNameOverlapWithTechRecords": []
+      },
+      {
+        "languageCode": "lua",
+        "observedLabels": [
+          "Tshiluba"
+        ],
+        "associationCount": 1,
+        "countries": [
+          {
+            "isoAlpha2": "CD",
+            "isoAlpha3": "COD",
+            "country": "DR Congo",
+            "languageLabel": "Tshiluba",
+            "sourceRow": 77
+          }
+        ],
+        "status": "provisional",
+        "possibleNameOverlapWithTechRecords": []
+      },
+      {
+        "languageCode": "mfe",
+        "observedLabels": [
+          "Mauritian Creole"
+        ],
+        "associationCount": 1,
+        "countries": [
+          {
+            "isoAlpha2": "MU",
+            "isoAlpha3": "MUS",
+            "country": "Mauritius",
+            "languageLabel": "Mauritian Creole",
+            "sourceRow": 172
+          }
+        ],
+        "status": "provisional",
+        "possibleNameOverlapWithTechRecords": []
+      },
+      {
+        "languageCode": "ndc",
+        "observedLabels": [
+          "Ndau"
+        ],
+        "associationCount": 1,
+        "countries": [
+          {
+            "isoAlpha2": "ZW",
+            "isoAlpha3": "ZWE",
+            "country": "Zimbabwe",
+            "languageLabel": "Ndau",
+            "sourceRow": 325
+          }
+        ],
+        "status": "provisional",
+        "possibleNameOverlapWithTechRecords": []
+      },
+      {
+        "languageCode": "nso",
+        "observedLabels": [
+          "Northern Sotho"
+        ],
+        "associationCount": 1,
+        "countries": [
+          {
+            "isoAlpha2": "ZA",
+            "isoAlpha3": "ZAF",
+            "country": "South Africa",
+            "languageLabel": "Northern Sotho",
+            "sourceRow": 259
+          }
+        ],
+        "status": "provisional",
+        "possibleNameOverlapWithTechRecords": []
+      },
+      {
+        "languageCode": "nzs",
+        "observedLabels": [
+          "New Zealand Sign Language"
+        ],
+        "associationCount": 1,
+        "countries": [
+          {
+            "isoAlpha2": "NZ",
+            "isoAlpha3": "NZL",
+            "country": "New Zealand",
+            "languageLabel": "New Zealand Sign Language",
+            "sourceRow": 198
+          }
+        ],
+        "status": "provisional",
+        "possibleNameOverlapWithTechRecords": []
+      },
+      {
+        "languageCode": "pau",
+        "observedLabels": [
+          "Palauan"
+        ],
+        "associationCount": 1,
+        "countries": [
+          {
+            "isoAlpha2": "PW",
+            "isoAlpha3": "PLW",
+            "country": "Palau",
+            "languageLabel": "Palauan",
+            "sourceRow": 211
+          }
+        ],
+        "status": "provisional",
+        "possibleNameOverlapWithTechRecords": []
+      },
+      {
+        "languageCode": "pov",
+        "observedLabels": [
+          "Upper Guinea Creole"
+        ],
+        "associationCount": 1,
+        "countries": [
+          {
+            "isoAlpha2": "GW",
+            "isoAlpha3": "GNB",
+            "country": "Guinea-Bissau",
+            "languageLabel": "Upper Guinea Creole",
+            "sourceRow": 107
+          }
+        ],
+        "status": "provisional",
+        "possibleNameOverlapWithTechRecords": []
+      },
+      {
+        "languageCode": "prs",
+        "observedLabels": [
+          "Dari"
+        ],
+        "associationCount": 1,
+        "countries": [
+          {
+            "isoAlpha2": "AF",
+            "isoAlpha3": "AFG",
+            "country": "Afghanistan",
+            "languageLabel": "Dari",
+            "sourceRow": 2
+          }
+        ],
+        "status": "provisional",
+        "possibleNameOverlapWithTechRecords": []
+      },
+      {
+        "languageCode": "smi",
+        "observedLabels": [
+          "Sami"
+        ],
+        "associationCount": 1,
+        "countries": [
+          {
+            "isoAlpha2": "NO",
+            "isoAlpha3": "NOR",
+            "country": "Norway",
+            "languageLabel": "Sami",
+            "sourceRow": 206
+          }
+        ],
+        "status": "provisional",
+        "possibleNameOverlapWithTechRecords": []
+      },
+      {
+        "languageCode": "tet",
+        "observedLabels": [
+          "Tetum"
+        ],
+        "associationCount": 1,
+        "countries": [
+          {
+            "isoAlpha2": "TL",
+            "isoAlpha3": "TLS",
+            "country": "Timor-Leste",
+            "languageLabel": "Tetum",
+            "sourceRow": 291
+          }
+        ],
+        "status": "provisional",
+        "possibleNameOverlapWithTechRecords": []
+      },
+      {
+        "languageCode": "toi",
+        "observedLabels": [
+          "Tonga"
+        ],
+        "associationCount": 1,
+        "countries": [
+          {
+            "isoAlpha2": "ZW",
+            "isoAlpha3": "ZWE",
+            "country": "Zimbabwe",
+            "languageLabel": "Tonga",
+            "sourceRow": 329
+          }
+        ],
+        "status": "provisional",
+        "possibleNameOverlapWithTechRecords": [
+          {
+            "id": "iso639-2:ton",
+            "iso639_1": "to",
+            "iso639_2": "ton",
+            "languageName": "Tonga",
+            "note": "Informational only: exact/normalized English label matches \"Tonga\" (ton), but geo code \"toi\" does NOT match \"ton\". Kept separate and provisional without merging."
+          }
+        ]
+      },
+      {
+        "languageCode": "tpi",
+        "observedLabels": [
+          "Tok Pisin"
+        ],
+        "associationCount": 1,
+        "countries": [
+          {
+            "isoAlpha2": "PG",
+            "isoAlpha3": "PNG",
+            "country": "Papua New Guinea",
+            "languageLabel": "Tok Pisin",
+            "sourceRow": 215
+          }
+        ],
+        "status": "provisional",
+        "possibleNameOverlapWithTechRecords": []
+      },
+      {
+        "languageCode": "tvl",
+        "observedLabels": [
+          "Tuvaluan"
+        ],
+        "associationCount": 1,
+        "countries": [
+          {
+            "isoAlpha2": "TV",
+            "isoAlpha3": "TUV",
+            "country": "Tuvalu",
+            "languageLabel": "Tuvaluan",
+            "sourceRow": 301
+          }
+        ],
+        "status": "provisional",
+        "possibleNameOverlapWithTechRecords": []
+      },
+      {
+        "languageCode": "zdj",
+        "observedLabels": [
+          "Comorian"
+        ],
+        "associationCount": 1,
+        "countries": [
+          {
+            "isoAlpha2": "KM",
+            "isoAlpha3": "COM",
+            "country": "Comoros",
+            "languageLabel": "Comorian",
+            "sourceRow": 59
+          }
+        ],
+        "status": "provisional",
+        "possibleNameOverlapWithTechRecords": []
+      },
+      {
+        "languageCode": "zib",
+        "observedLabels": [
+          "Zimbabwean Sign Language"
+        ],
+        "associationCount": 1,
+        "countries": [
+          {
+            "isoAlpha2": "ZW",
+            "isoAlpha3": "ZWE",
+            "country": "Zimbabwe",
+            "languageLabel": "Zimbabwean Sign Language",
+            "sourceRow": 334
+          }
+        ],
+        "status": "provisional",
+        "possibleNameOverlapWithTechRecords": []
+      }
+    ],
+    "techOnlyCodes": [
+      {
+        "iso639_1": "ab",
+        "iso639_2": "abk",
+        "languageName": "Abkhazian",
+        "nativeName": "аҧсуа бызшәа",
+        "sourceRow": 2
+      },
+      {
+        "iso639_1": "aa",
+        "iso639_2": "aar",
+        "languageName": "Afar",
+        "nativeName": "Afaraf",
+        "sourceRow": 3
+      },
+      {
+        "iso639_1": "ak",
+        "iso639_2": "aka",
+        "languageName": "Akan",
+        "nativeName": "Akan",
+        "sourceRow": 5
+      },
+      {
+        "iso639_1": "an",
+        "iso639_2": "arg",
+        "languageName": "Aragonese",
+        "nativeName": "aragonés",
+        "sourceRow": 9
+      },
+      {
+        "iso639_1": "as",
+        "iso639_2": "asm",
+        "languageName": "Assamese",
+        "nativeName": "অসমীয়া",
+        "sourceRow": 11
+      },
+      {
+        "iso639_1": "av",
+        "iso639_2": "ava",
+        "languageName": "Avaric",
+        "nativeName": "авар мацӀ",
+        "sourceRow": 12
+      },
+      {
+        "iso639_1": "bm",
+        "iso639_2": "bam",
+        "languageName": "Bambara",
+        "nativeName": "bamanankan",
+        "sourceRow": 15
+      },
+      {
+        "iso639_1": "ba",
+        "iso639_2": "bak",
+        "languageName": "Bashkir",
+        "nativeName": "башҡорт теле",
+        "sourceRow": 16
+      },
+      {
+        "iso639_1": "bh",
+        "iso639_2": "bih",
+        "languageName": "Bihari",
+        "nativeName": "भोजपुरी",
+        "sourceRow": 20
+      },
+      {
+        "iso639_1": "br",
+        "iso639_2": "bre",
+        "languageName": "Breton",
+        "nativeName": "brezhoneg",
+        "sourceRow": 23
+      },
+      {
+        "iso639_1": "ch",
+        "iso639_2": "cha",
+        "languageName": "Chamorro",
+        "nativeName": "Chamoru",
+        "sourceRow": 27
+      },
+      {
+        "iso639_1": "ce",
+        "iso639_2": "che",
+        "languageName": "Chechen",
+        "nativeName": "нохчийн мотт",
+        "sourceRow": 28
+      },
+      {
+        "iso639_1": "cu",
+        "iso639_2": "chu",
+        "languageName": "Church Slavic",
+        "nativeName": "ѩзыкъ словѣньскъ",
+        "sourceRow": 31
+      },
+      {
+        "iso639_1": "cv",
+        "iso639_2": "chv",
+        "languageName": "Chuvash",
+        "nativeName": "чӑваш чӗлхи",
+        "sourceRow": 32
+      },
+      {
+        "iso639_1": "kw",
+        "iso639_2": "cor",
+        "languageName": "Cornish",
+        "nativeName": "Kernewek",
+        "sourceRow": 33
+      },
+      {
+        "iso639_1": "co",
+        "iso639_2": "cos",
+        "languageName": "Corsican",
+        "nativeName": "corsu",
+        "sourceRow": 34
+      },
+      {
+        "iso639_1": "cr",
+        "iso639_2": "cre",
+        "languageName": "Cree",
+        "nativeName": "ᓀᐦᐃᔭᐍᐏᐣ",
+        "sourceRow": 35
+      },
+      {
+        "iso639_1": "eo",
+        "iso639_2": "epo",
+        "languageName": "Esperanto",
+        "nativeName": "Esperanto",
+        "sourceRow": 43
+      },
+      {
+        "iso639_1": "ee",
+        "iso639_2": "ewe",
+        "languageName": "Ewe",
+        "nativeName": "Eʋegbe",
+        "sourceRow": 45
+      },
+      {
+        "iso639_1": "fo",
+        "iso639_2": "fao",
+        "languageName": "Faroese",
+        "nativeName": "føroyskt",
+        "sourceRow": 46
+      },
+      {
+        "iso639_1": "ff",
+        "iso639_2": "ful",
+        "languageName": "Fulah",
+        "nativeName": "Fulfulde",
+        "sourceRow": 50
+      },
+      {
+        "iso639_1": "gl",
+        "iso639_2": "glg",
+        "languageName": "Galician",
+        "nativeName": "Galego",
+        "sourceRow": 51
+      },
+      {
+        "iso639_1": "lg",
+        "iso639_2": "lug",
+        "languageName": "Ganda",
+        "nativeName": "Luganda",
+        "sourceRow": 52
+      },
+      {
+        "iso639_1": "gu",
+        "iso639_2": "guj",
+        "languageName": "Gujarati",
+        "nativeName": "ગુજરાતી",
+        "sourceRow": 57
+      },
+      {
+        "iso639_1": "ha",
+        "iso639_2": "hau",
+        "languageName": "Hausa",
+        "nativeName": "هَوُسَ",
+        "sourceRow": 59
+      },
+      {
+        "iso639_1": "io",
+        "iso639_2": "ido",
+        "languageName": "Ido",
+        "nativeName": "Ido",
+        "sourceRow": 66
+      },
+      {
+        "iso639_1": "ig",
+        "iso639_2": "ibo",
+        "languageName": "Igbo",
+        "nativeName": "Asụsụ Igbo",
+        "sourceRow": 67
+      },
+      {
+        "iso639_1": "ia",
+        "iso639_2": "ina",
+        "languageName": "Interlingua",
+        "nativeName": "Interlingua",
+        "sourceRow": 69
+      },
+      {
+        "iso639_1": "ie",
+        "iso639_2": "ile",
+        "languageName": "Interlingue",
+        "nativeName": "Interlingue",
+        "sourceRow": 70
+      },
+      {
+        "iso639_1": "iu",
+        "iso639_2": "iku",
+        "languageName": "Inuktitut",
+        "nativeName": "ᐃᓄᒃᑎᑐᑦ",
+        "sourceRow": 71
+      },
+      {
+        "iso639_1": "ik",
+        "iso639_2": "ipk",
+        "languageName": "Inupiaq",
+        "nativeName": "Iñupiaq",
+        "sourceRow": 72
+      },
+      {
+        "iso639_1": "jv",
+        "iso639_2": "jav",
+        "languageName": "Javanese",
+        "nativeName": "ꦧꦱꦗꦮ",
+        "sourceRow": 76
+      },
+      {
+        "iso639_1": "kl",
+        "iso639_2": "kal",
+        "languageName": "Kalaallisut",
+        "nativeName": "kalaallisut",
+        "sourceRow": 77
+      },
+      {
+        "iso639_1": "kn",
+        "iso639_2": "kan",
+        "languageName": "Kannada",
+        "nativeName": "ಕನ್ನಡ",
+        "sourceRow": 78
+      },
+      {
+        "iso639_1": "kr",
+        "iso639_2": "kau",
+        "languageName": "Kanuri",
+        "nativeName": "Kanuri",
+        "sourceRow": 79
+      },
+      {
+        "iso639_1": "ks",
+        "iso639_2": "kas",
+        "languageName": "Kashmiri",
+        "nativeName": "कश्मीरी",
+        "sourceRow": 80
+      },
+      {
+        "iso639_1": "ki",
+        "iso639_2": "kik",
+        "languageName": "Kikuyu",
+        "nativeName": "Gĩkũyũ",
+        "sourceRow": 83
+      },
+      {
+        "iso639_1": "kv",
+        "iso639_2": "kom",
+        "languageName": "Komi",
+        "nativeName": "коми кыв",
+        "sourceRow": 85
+      },
+      {
+        "iso639_1": "kj",
+        "iso639_2": "kua",
+        "languageName": "Kuanyama",
+        "nativeName": "Kuanyama",
+        "sourceRow": 88
+      },
+      {
+        "iso639_1": "ku",
+        "iso639_2": "kur",
+        "languageName": "Kurdish",
+        "nativeName": "Kurdî",
+        "sourceRow": 89
+      },
+      {
+        "iso639_1": "li",
+        "iso639_2": "lim",
+        "languageName": "Limburgish",
+        "nativeName": "Limburgs",
+        "sourceRow": 94
+      },
+      {
+        "iso639_1": "lu",
+        "iso639_2": "lub",
+        "languageName": "Luba-Katanga",
+        "nativeName": "Kiluba",
+        "sourceRow": 97
+      },
+      {
+        "iso639_1": "ml",
+        "iso639_2": "mal",
+        "languageName": "Malayalam",
+        "nativeName": "മലയാളം",
+        "sourceRow": 102
+      },
+      {
+        "iso639_1": "gv",
+        "iso639_2": "glv",
+        "languageName": "Manx",
+        "nativeName": "Gaelg",
+        "sourceRow": 104
+      },
+      {
+        "iso639_1": "mr",
+        "iso639_2": "mar",
+        "languageName": "Marathi",
+        "nativeName": "मराठी",
+        "sourceRow": 106
+      },
+      {
+        "iso639_1": "nv",
+        "iso639_2": "nav",
+        "languageName": "Navajo",
+        "nativeName": "Diné bizaad",
+        "sourceRow": 110
+      },
+      {
+        "iso639_1": "se",
+        "iso639_2": "sme",
+        "languageName": "Northern Sami",
+        "nativeName": "Davvisámegiella",
+        "sourceRow": 114
+      },
+      {
+        "iso639_1": "no",
+        "iso639_2": "nor",
+        "languageName": "Norwegian",
+        "nativeName": "Norsk",
+        "sourceRow": 115
+      },
+      {
+        "iso639_1": "oc",
+        "iso639_2": "oci",
+        "languageName": "Occitan",
+        "nativeName": "occitan",
+        "sourceRow": 118
+      },
+      {
+        "iso639_1": "oj",
+        "iso639_2": "oji",
+        "languageName": "Ojibwa",
+        "nativeName": "ᐊᓂᔑᓈᐯᒧᐎᓐ",
+        "sourceRow": 119
+      },
+      {
+        "iso639_1": "or",
+        "iso639_2": "ori",
+        "languageName": "Oriya",
+        "nativeName": "ଓଡ଼ିଆ",
+        "sourceRow": 120
+      },
+      {
+        "iso639_1": "om",
+        "iso639_2": "orm",
+        "languageName": "Oromo",
+        "nativeName": "Afaan Oromoo",
+        "sourceRow": 121
+      },
+      {
+        "iso639_1": "os",
+        "iso639_2": "oss",
+        "languageName": "Ossetian",
+        "nativeName": "ирон æвзаг",
+        "sourceRow": 122
+      },
+      {
+        "iso639_1": "pi",
+        "iso639_2": "pli",
+        "languageName": "Pali",
+        "nativeName": "पाऴि",
+        "sourceRow": 123
+      },
+      {
+        "iso639_1": "pa",
+        "iso639_2": "pan",
+        "languageName": "Punjabi",
+        "nativeName": "ਪੰਜਾਬੀ",
+        "sourceRow": 128
+      },
+      {
+        "iso639_1": "sa",
+        "iso639_2": "san",
+        "languageName": "Sanskrit",
+        "nativeName": "संस्कृतम्",
+        "sourceRow": 136
+      },
+      {
+        "iso639_1": "sc",
+        "iso639_2": "srd",
+        "languageName": "Sardinian",
+        "nativeName": "sardu",
+        "sourceRow": 137
+      },
+      {
+        "iso639_1": "gd",
+        "iso639_2": "gla",
+        "languageName": "Scottish Gaelic",
+        "nativeName": "Gàidhlig",
+        "sourceRow": 138
+      },
+      {
+        "iso639_1": "ii",
+        "iso639_2": "iii",
+        "languageName": "Sichuan Yi",
+        "nativeName": "ꆈꌠ꒿ Nuosuhxop",
+        "sourceRow": 141
+      },
+      {
+        "iso639_1": "sd",
+        "iso639_2": "snd",
+        "languageName": "Sindhi",
+        "nativeName": "सिन्धी",
+        "sourceRow": 142
+      },
+      {
+        "iso639_1": "su",
+        "iso639_2": "sun",
+        "languageName": "Sundanese",
+        "nativeName": "Basa Sunda",
+        "sourceRow": 150
+      },
+      {
+        "iso639_1": "tl",
+        "iso639_2": "tgl",
+        "languageName": "Tagalog",
+        "nativeName": "Wikang Tagalog",
+        "sourceRow": 154
+      },
+      {
+        "iso639_1": "ty",
+        "iso639_2": "tah",
+        "languageName": "Tahitian",
+        "nativeName": "Reo Tahiti",
+        "sourceRow": 155
+      },
+      {
+        "iso639_1": "tt",
+        "iso639_2": "tat",
+        "languageName": "Tatar",
+        "nativeName": "татар теле",
+        "sourceRow": 158
+      },
+      {
+        "iso639_1": "te",
+        "iso639_2": "tel",
+        "languageName": "Telugu",
+        "nativeName": "తెలుగు",
+        "sourceRow": 159
+      },
+      {
+        "iso639_1": "bo",
+        "iso639_2": "bod",
+        "languageName": "Tibetan",
+        "nativeName": "བོད་ཡིག",
+        "sourceRow": 161
+      },
+      {
+        "iso639_1": "tw",
+        "iso639_2": "twi",
+        "languageName": "Twi",
+        "nativeName": "Twi",
+        "sourceRow": 168
+      },
+      {
+        "iso639_1": "ug",
+        "iso639_2": "uig",
+        "languageName": "Uighur",
+        "nativeName": "ئۇيغۇرچە",
+        "sourceRow": 169
+      },
+      {
+        "iso639_1": "vo",
+        "iso639_2": "vol",
+        "languageName": "Volapük",
+        "nativeName": "Volapük",
+        "sourceRow": 175
+      },
+      {
+        "iso639_1": "wa",
+        "iso639_2": "wln",
+        "languageName": "Walloon",
+        "nativeName": "Walon",
+        "sourceRow": 176
+      },
+      {
+        "iso639_1": "cy",
+        "iso639_2": "cym",
+        "languageName": "Welsh",
+        "nativeName": "Cymraeg",
+        "sourceRow": 177
+      },
+      {
+        "iso639_1": "fy",
+        "iso639_2": "fry",
+        "languageName": "Western Frisian",
+        "nativeName": "Frysk",
+        "sourceRow": 178
+      },
+      {
+        "iso639_1": "wo",
+        "iso639_2": "wol",
+        "languageName": "Wolof",
+        "nativeName": "Wollof",
+        "sourceRow": 179
+      },
+      {
+        "iso639_1": "yi",
+        "iso639_2": "yid",
+        "languageName": "Yiddish",
+        "nativeName": "ייִדיש",
+        "sourceRow": 181
+      },
+      {
+        "iso639_1": "yo",
+        "iso639_2": "yor",
+        "languageName": "Yoruba",
+        "nativeName": "Yorùbá",
+        "sourceRow": 182
+      },
+      {
+        "iso639_1": "za",
+        "iso639_2": "zha",
+        "languageName": "Zhuang",
+        "nativeName": "Saɯ cueŋƅ",
+        "sourceRow": 183
+      }
+    ],
+    "matchedCodeLabelDifferences": [
+      {
+        "iso639_2": "div",
+        "techLanguageName": "Divehi",
+        "geoLanguageLabel": "Maldivian",
+        "countries": [
+          "Maldives"
+        ],
+        "sourceRows": [
+          163
+        ]
+      },
+      {
+        "iso639_2": "fas",
+        "techLanguageName": "Persian",
+        "geoLanguageLabel": "Persian (Farsi)",
+        "countries": [
+          "Iran"
+        ],
+        "sourceRows": [
+          118
+        ]
+      },
+      {
+        "iso639_2": "grn",
+        "techLanguageName": "Guarani",
+        "geoLanguageLabel": "Guaraní",
+        "countries": [
+          "Argentina",
+          "Bolivia",
+          "Paraguay"
+        ],
+        "sourceRows": [
+          10,
+          31,
+          216
+        ]
+      },
+      {
+        "iso639_2": "hat",
+        "techLanguageName": "Haitian",
+        "geoLanguageLabel": "Haitian Creole",
+        "countries": [
+          "Haiti"
+        ],
+        "sourceRows": [
+          110
+        ]
+      },
+      {
+        "iso639_2": "kon",
+        "techLanguageName": "Kongo",
+        "geoLanguageLabel": "Kikongo",
+        "countries": [
+          "DR Congo",
+          "Republic of the Congo"
+        ],
+        "sourceRows": [
+          74,
+          227
+        ]
+      },
+      {
+        "iso639_2": "mri",
+        "techLanguageName": "Maori",
+        "geoLanguageLabel": "Māori",
+        "countries": [
+          "New Zealand"
+        ],
+        "sourceRows": [
+          197
+        ]
+      },
+      {
+        "iso639_2": "nbl",
+        "techLanguageName": "South Ndebele",
+        "geoLanguageLabel": "Southern Ndebele",
+        "countries": [
+          "South Africa"
+        ],
+        "sourceRows": [
+          260
+        ]
+      },
+      {
+        "iso639_2": "nde",
+        "techLanguageName": "North Ndebele",
+        "geoLanguageLabel": "Northern Ndebele",
+        "countries": [
+          "Zimbabwe"
+        ],
+        "sourceRows": [
+          326
+        ]
+      },
+      {
+        "iso639_2": "nya",
+        "techLanguageName": "Chichewa",
+        "geoLanguageLabel": "Chewa",
+        "countries": [
+          "Malawi",
+          "Zimbabwe"
+        ],
+        "sourceRows": [
+          159,
+          320
+        ]
+      },
+      {
+        "iso639_2": "run",
+        "techLanguageName": "Rundi",
+        "geoLanguageLabel": "Kirundi",
+        "countries": [
+          "Burundi"
+        ],
+        "sourceRows": [
+          44
+        ]
+      },
+      {
+        "iso639_2": "slv",
+        "techLanguageName": "Slovenian",
+        "geoLanguageLabel": "Slovene",
+        "countries": [
+          "Slovenia"
+        ],
+        "sourceRows": [
+          253
+        ]
+      },
+      {
+        "iso639_2": "sot",
+        "techLanguageName": "Southern Sotho",
+        "geoLanguageLabel": "Sotho",
+        "countries": [
+          "Lesotho",
+          "Zimbabwe"
+        ],
+        "sourceRows": [
+          149,
+          328
+        ]
+      },
+      {
+        "iso639_2": "ssw",
+        "techLanguageName": "Swati",
+        "geoLanguageLabel": "Swazi",
+        "countries": [
+          "Eswatini",
+          "South Africa"
+        ],
+        "sourceRows": [
+          89,
+          262
+        ]
+      },
+      {
+        "iso639_2": "ton",
+        "techLanguageName": "Tonga",
+        "geoLanguageLabel": "Tongan",
+        "countries": [
+          "Tonga"
+        ],
+        "sourceRows": [
+          294
+        ]
+      }
+    ],
+    "nonDestructiveTrimDifferences": [],
+    "nonDestructiveCaseDifferences": []
+  },
+  "errors": [],
+  "warnings": [
+    "data/imports/tech-language-codes_EN.xlsx row 10 [Native Name] (POSSIBLE_CORRUPTED_PLACEHOLDER): Value \"Հայdelays\" contains literal ASCII fragment \"delays\" fused to non-ASCII script; preserved verbatim from source workbook and flagged for manual verification.",
+    "33 distinct geographical language codes do not directly match ISO 639-2 codes in tech-language-codes_EN.xlsx and are preserved as provisional records pending verification.",
+    "1 geographical language code(s) map to multiple distinct labels (sot).",
+    "1 Native Name value(s) appear on multiple technical language rows (isiNdebele)."
+  ]
+}
